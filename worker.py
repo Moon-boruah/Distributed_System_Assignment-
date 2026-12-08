@@ -1,4 +1,3 @@
-"""Run this on the second machine (System 2):  python worker.py [port]"""
 import socket
 import sys
 
